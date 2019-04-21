@@ -14,6 +14,8 @@ Finished compiled programs can be found [here: Artifactory](https://drive.google
 How to set up a test bench using JSON can be found [here: Setup JSON](https://github.com/DimaBond174/cache_multi_thread/wiki/1.-Setup-JSON)
 
 Here are step-by-step instructions on how to compile a test bench from the source itself:
+[2. How to cmake](https://github.com/DimaBond174/cache_multi_thread/wiki/2.-How-to-cmake)
+
 
 
 ---
