@@ -9,7 +9,7 @@ In order to facilitate the expansion of testing options, I selected groups of ob
 3) Helper classes for setting up and testing for various operating systems
 This will facilitate the expansion of the test bench to cover aspects and algorithms that interest you.
 
-Finished compiled programs can be found here:
+Finished compiled programs can be found [here: Artifactory](https://drive.google.com/open?id=1__Rwv0C6QR0pvylbHYr8hGl4n_ivHqll)
 
 How to set up a stand using JSON can be found here:
 
