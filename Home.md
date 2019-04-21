@@ -11,9 +11,9 @@ This will facilitate the expansion of the test bench to cover aspects and algori
 
 Finished compiled programs can be found [here: Artifactory](https://drive.google.com/open?id=1__Rwv0C6QR0pvylbHYr8hGl4n_ivHqll)
 
-How to set up a stand using JSON can be found here:
+How to set up a test bench using JSON can be found [here: Setup JSON](https://github.com/DimaBond174/cache_multi_thread/wiki/1.-Setup-JSON)
 
-Here are step-by-step instructions on how to compile a stand from the source itself:
+Here are step-by-step instructions on how to compile a test bench from the source itself:
 
 
 ---
