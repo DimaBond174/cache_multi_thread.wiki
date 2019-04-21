@@ -1,1 +1,17 @@
-Welcome to the cache_multi_thread wiki!
+###  Welcome to the cache_multi_thread wiki!
+
+You are reading the documentation for the repository (), created by me for comparative testing of various algorithms on the speed of work.
+
+After the publication of previous tests of [single-stream caching algorithms](https://github.com/DimaBond174/cache_single_thread), I received suggestions from people to test how the algorithms will behave when working with strings, as well as facilitate the possibility of compiling / reproducing the results.
+In order to facilitate the expansion of testing options, I selected groups of objects:
+1) Proxy classes to access data caching algorithms
+2) Classes for the preparation of test data and providing the tests with that data
+3) Helper classes for setting up and testing for various operating systems
+This will facilitate the expansion of the test bench to cover aspects and algorithms that interest you.
+
+Finished compiled programs can be found here:
+
+How to set up a stand using JSON can be found here:
+
+Here are step-by-step instructions on how to compile a stand from the source itself:
+
