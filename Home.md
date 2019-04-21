@@ -1,6 +1,6 @@
 ###  Welcome to the cache_multi_thread wiki!
 
-You are reading the documentation for the repository (), created by me for comparative testing of various algorithms on the speed of work.
+You are reading the documentation for the repository [cache_multi_thread](https://github.com/DimaBond174/cache_multi_thread), created by me for comparative testing of various algorithms on the speed of work.
 
 After the publication of previous tests of [single-stream caching algorithms](https://github.com/DimaBond174/cache_single_thread), I received suggestions from people to test how the algorithms will behave when working with strings, as well as facilitate the possibility of compiling / reproducing the results.
 In order to facilitate the expansion of testing options, I selected groups of objects:
@@ -15,3 +15,7 @@ How to set up a stand using JSON can be found here:
 
 Here are step-by-step instructions on how to compile a stand from the source itself:
 
+
+---
+  Copyright (c) Dmitriy Bondarenko,
+  feel free to contact me: specnet.messenger@gmail.com
