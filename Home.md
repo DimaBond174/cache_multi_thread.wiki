@@ -16,7 +16,7 @@ How to set up a test bench using JSON can be found [here: Setup JSON](https://gi
 Here are step-by-step instructions on how to compile a test bench from the source itself:
 [2. How to cmake](https://github.com/DimaBond174/cache_multi_thread/wiki/2.-How-to-cmake)
 
-
+My ideas for the development of caching algorithms: [3. Development of caching algorithms](https://github.com/DimaBond174/cache_multi_thread/wiki/3.-Development-of-caching-algorithms)
 
 ---
   Copyright (c) Dmitriy Bondarenko,
